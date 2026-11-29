@@ -12,4 +12,5 @@ TODO
    CV_2026/requisitos_cartas/requisitos.rst
    produccion_2026
    proyecto_fer_2026.rst
+   plan_de_trabajo.2027.rst
 
