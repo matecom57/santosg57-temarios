@@ -57,6 +57,13 @@ de epilepsia farmacorresistente", Maestría en Ciencias (Neurobiología), UNAM, 
 susceptibilidad a presentar crisis convulsivas de dificil control farmacologico", Maestría en Ciencias (Neurobiología), UNAM, agosto, 
 2026.
 
+3. RUIZ-ACOSTA, P., "MODELADO BIOFÍSICO A PARTIR DE IMÁGENES SENSIBLES A DIFUSIÓN PARA CARACTERIZAR ANORMALIDADES 
+MICROESTRUCTURALES DE LA CORTEZA CEREBRAL EN UN MODELO MURINO", Maestría en Ciencias (Neurobiología), UNAM, agosto, 2026.
+2026.
+
+4. Silos-Guajardo, A., "Participación de la Prolactina en la Proliferación de precursores oligodendrogliales", 
+Maestría en Ciencias (Neurobiología), UNAM, agosto, 2026.
+
 
 **Agradecimientos Jornadas Académicas**
 
