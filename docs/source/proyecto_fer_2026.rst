@@ -40,7 +40,7 @@ divulgación de la ciencia, con el
 propósito de acercar el conocimiento científico a diversos sectores de la sociedad, despertar vocaciones tempranas y contribuir al fortalecimiento de una 
 cultura científica accesible, crítica y participativa.
 
-3, Apoyar a los estudiantes y colegas en estadística y leguajes de programación.
+3. Apoyar a los estudiantes y colegas en estadística y leguajes de programación.
 
 4. Impartir cursos de programación, estadística, métodos numéricos en el Instituo de Neurobiología.
 
