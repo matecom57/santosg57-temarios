@@ -1,43 +1,62 @@
 Mis Actividades
 ===============
 
-	Mis Actividades
+Mis Actividades
+
 1. Colaborar con el DR. Barrios en su proyecto de investigación: “Estudio de la conectividad funcional cerebral 
 dinámica durante procesos de atención controlada y auto-referencia”.
+
 Mis actividades principales son:
+
 a)	Checar la integridad de los datos de los participantes: Verificar la correspondencia de identificadores de 
 sujetos (IDs), sesiones y modalidades (estructural T1w, funcional en reposo rs-fMRI y puntajes cognitivos) entre la 
 colección pre-analizada y las tablas clínicas/conductuales.
+
 b)	Revisión de métricas de QC: Generar reportes previos de calidad para identificar artefactos de movimiento, 
 fallos de segmentación o normalización, etc.
+
 c)	Control de calidad morfométrico: Revisar valores atípicos (outliers) anatómicos, asimetrías extremas o errores 
 de reconstrucción pial/white matter.
+
 d)	Modelado estadístico y covariables: Ajustar modelos lineales o mixtos para caracterizar la distribución del 
 grosor cortical, controlando por variables confusoras típicas (edad, sexo, volumen intracraneal total o escolaridad, 
 según disponibilidad).
+
 e)	Definición de nodos y series temporales: Extraer series temporales promedio (o componentes) de las regiones 
 cerebrales seleccionadas y verificar el preprocesamiento de señales confusoras (nuisance regression, filtrado de 
 frecuencias, interpolación si aplica).
+
 f)	Ventanas corredizas: Elegir y justificar parámetros clave —longitud de ventana, paso/desplazamiento (step) y 
 forma de ventana (rectangular o Gaussiana)— para estimar matrices de conectividad en el tiempo por participante.
+
 g)	Pipelines documentados y versionados para extracción, cálculo de métricas dinámicas, k-means y análisis 
 estadístico.
+
 2. Continuar participando activamente en iniciativas, talleres y espacios académicos que fomenten la difusión y 
 divulgación de la ciencia, con el propósito de acercar el conocimiento científico a diversos sectores de la sociedad, 
 despertar vocaciones tempranas y contribuir al fortalecimiento de una cultura científica accesible, crítica y 
 participativa.
+
 3. Apoyar a los estudiantes y colegas en estadística y leguajes de programación.
+
 4. Impartir cursos de programación, estadística, métodos numéricos en el Instituto de Neurobiología.
+
 5. Garantizar la alta disponibilidad, integridad y rendimiento óptimo de la base de datos XNAT, encargada de 
 administrar las imágenes de resonancia magnética (estructural y funcional) de los proyectos de investigación.
+
 Actividades principales:
+
 a.	Supervisión en tiempo real: Vigilar CPU, memoria, espacio en disco, latencia, bloqueos y conexiones activas.
+
 b.	Atención de alertas: Responder a alarmas automáticas de caída de servicio, saturación o consultas lentas en 
 cualquier turno (día, noche o fines de semana).
+
 c.	Gestión de copias de seguridad: Programar, verificar y probar respaldos completos, diferenciales e 
 incrementales en sitios locales o en la nube.
+
 d.	Pruebas de restauración: Validar periódicamente que los respaldos realmente recuperan los datos en tiempos 
 aceptables
+
 e.	Gestión de cambios y ventanas de mantenimiento: Aplicar actualizaciones, esquemas o parches coordinando 
 ventanas de bajo tráfico o sin tiempo de inactividad.
 
@@ -46,7 +65,9 @@ de imágenes de resonancia magnética (como fMRI, DTI o morfometría), mis activ
 principales: a) Incorporación de computadoras al cluster, b) Definición de usuarios al cluster, c) Gestión de recursos 
 y colas, d) Optimización de software científico, e) Administración de almacenamiento y mantenimiento de 
 infraestructura.
+
 Desglose de cada una de las actividades:
+
 a)	Incorporación de computadoras al cluster.
 
 •	Instalación y configuración del sistema operativo UBUNTU-Linux
@@ -66,6 +87,7 @@ c)	Gestión de recursos y colas
 •	Optimización de perfiles de recursos: Ajustar límites de memoria RAM, tiempos de ejecución y asignación de 
 núcleos (CPU/GPU) según el tipo de flujo de trabajo (por ejemplo, evitar que trabajos pesados de preprocesamiento 
 colapsen nodos completos).
+
 •	Implementación de arreglos de tareas: Ayudar a los investigadores a paralelizar el procesamiento de cientos de 
 sujetos o sesiones de resonancia simultáneamente sin saturar el sistema.
 
