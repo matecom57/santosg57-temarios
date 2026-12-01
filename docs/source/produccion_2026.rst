@@ -47,6 +47,10 @@ Carranza-Aguilar a ,* ,a Eduardo A. Garza-Villarreal, "Morphine self-administrat
 cerebello-cerebral connectivity, and changes in navigational organization in male Wistar rats", Progress in Neuropsychopharmacology & 
 Biological Psychiatry, 1-11, June, 2026.
 
+**Agradecimientos en Tesis de Doctorado**
+
+1. Rasgado-Toledo, J., "Estrés ࣱsico y psicológico como factor de vulnerabilidad al consumo y 
+recaída en alcoholismo crónico", Doctorado en Ciencias (Neurobiología), UNAM, febrero, 2026.
 
 **Agradecimientos en Tesis de Maestría** 
 
